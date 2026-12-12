@@ -323,6 +323,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 | [Tella](https://www.tella.com/) | From $12/mo (annual) | Web | AI auto-editing of screen recordings |
 | [Screen Studio](https://screen.studio/) | From $229 one-time | Mac | Beautiful auto-zoom on clicks |
 | [OBS Studio](https://obsproject.com/) | Free (open-source) | Desktop | Industry standard streaming and recording |
+| [YapCam](https://yapcam.cc/) | Free; Pro from $4.99/mo | iOS, iPadOS, Web | Script under the lens that follows your voice in 33 languages |
 
 ---
 
