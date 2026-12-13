@@ -49,6 +49,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 | [Spikes Studio](https://www.spikes.studio/) | Free (watermarked, 720p); from $19/mo | Web | Built for streamers and gaming content |
 | [Eklipse](https://eklipse.gg/) | Free (720p, 15 clips/stream); paid plans | Web | AI gaming highlight detection, 300+ games fully supported |
 | [Framedrop](https://www.framedrop.ai/) | Free (60 min talking); from $12.50/mo | Web | Speech, transcript search, and scene change detection |
+| [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | Free | MCP server (local) | Turns long videos into branded, captioned vertical shorts; AI picks the moments |
 | [Vmaker](https://www.vmaker.com/) | Freemium (limits apply) | Web, Desktop | Also serves as screen recorder |
 | [QuickReel](https://www.quickreel.io/) | Subscription plans | Web, Desktop | Desktop app available (Mac/Windows) |
 | [MakeShorts](https://www.makeshorts.ai/) | Pay-per-minute | Web | Flexible minute-based pricing |
