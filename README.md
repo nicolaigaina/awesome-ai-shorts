@@ -369,6 +369,8 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 - [Podcast Marketing: Top Tips for 2026](https://riverside.com/blog/podcast-marketing)
 - [Short-Form Video Strategy That Actually Works 2026](https://content-whale.com/blog/master-short-form-video-content-guide/)
 
+- [December 2026 TikTok Product Video Study (Nolyn)](https://www.nolyn.ai/case-studies/viral-tiktok-product-videos) — 24 US product ad examples with view counts and notes on their opening seconds.
+
 #### Captions & Subtitles Best Practices
 
 - [Viral Caption Styles 2026: Best Fonts & Trends to Boost Retention](https://www.autoshorts.app/en/blog/viral-captions-2026) — Font trends and styling for maximum watch time
