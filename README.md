@@ -87,6 +87,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 | [Happy Scribe](https://www.happyscribe.com/) | Free (10 min); from $17/mo | Web | Hybrid human + AI transcription for highest accuracy |
 | [Descript](https://www.descript.com/) | Free; from $16/mo | Web, Desktop | Edit video by editing transcript text |
 | [Rev](https://www.rev.com/) | AI: $0.25/min; Human: $1.99/min | Web, API | Human transcription option for critical accuracy |
+| [AhaCut](https://ahacut.com/srt-to-motion-graphics/) | Free trial (3,000 credits); from $9/mo | Web, API | Turns .srt subtitles, scripts, or voiceovers into timeline-synced 1080p motion graphics and transparent ProRes 4444 overlays |
 
 ### Open-Source Transcription
 
@@ -210,6 +211,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | 4k+ | Python | Automatic scene cut/transition detection |
 | [OpenCV](https://opencv.org/) | 86k+ | C++/Python | Computer vision with face detection and video analysis |
 | [Remotion](https://github.com/remotion-dev/remotion) | 38k+ | TypeScript | Make videos programmatically with React |
+| [srt-timeline-toolkit](https://github.com/ahacutsaas-ctrl/srt-timeline-toolkit) | MIT | JavaScript | Zero-dependency Node.js CLI to repair SRT/VTT encoding, convert VTT/SRT, scale speed/FPS, extract YouTube chapters, merge bilingual subtitles, and lint timelines |
 
 ### Speech & Transcription
 
