@@ -107,6 +107,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 | [Deepgram](https://deepgram.com/) | From $0.0077/min | Lowest per-minute pricing at scale, Nova-3 model |
 | [Otter.ai](https://otter.ai/) | Free (300 min/mo); from $16.99/mo | Best meeting transcription with real-time collaboration |
 | [Sonix](https://sonix.ai/) | $10/hr pay-as-you-go | 40+ languages, hybrid pricing model |
+| [ReMynd](https://remyndai.com) | Freemium | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
