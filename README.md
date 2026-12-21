@@ -348,6 +348,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 - [Transitioning Long-Form Content to YouTube Shorts](https://blog.youtube/creator-and-artist-stories/transitioning-your-long-form-content-to-youtube-shorts/) — Official YouTube blog
 - [How to Create YouTube Shorts from Existing Videos](https://www.descript.com/blog/article/how-to-create-youtube-shorts-from-existing-video)
 - [How to Make YouTube Shorts: Ultimate Tutorial](https://www.opus.pro/blog/how-to-make-youtube-shorts)
+- [Ace Data Cloud guide to generating and retrieving Seedance clips in n8n](https://docs.acedata.cloud/en/integrations/n8n-seedance) — Import a workflow for creating a clip, then poll the original job before reviewing or exporting the video. Generation is metered.
 
 #### Platform-Specific Guides
 
