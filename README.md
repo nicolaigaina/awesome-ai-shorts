@@ -258,6 +258,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 | [ClipsAI](https://github.com/ClipsAI/clipsai) | - | Python library for auto long-to-clip conversion |
 | [AutoMediaV2](https://github.com/Corzed/AutoMediaV2) | - | Generate clips + captions + auto-upload to YouTube Shorts |
 | [Cyber Collector](https://t.me/cybercollectorbot) | — | Free Telegram bot for downloading TikTok (no watermark), Instagram Reels/Stories, YouTube + Shorts, X/Twitter, and Facebook videos — source material for repurposing. No signup, no ads. [Website](https://cybercollector.hitkey.io) |
+| [K-Shorts Studio](https://github.com/lsszz2100/kshorts-studio) | 76 | Open-source Windows app: topic to Korean AI short with script, voice, subtitles and BGM |
 
 ### Cloud GPU Platforms
 
