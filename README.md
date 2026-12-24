@@ -52,6 +52,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 | [Vmaker](https://www.vmaker.com/) | Freemium (limits apply) | Web, Desktop | Also serves as screen recorder |
 | [QuickReel](https://www.quickreel.io/) | Subscription plans | Web, Desktop | Desktop app available (Mac/Windows) |
 | [MakeShorts](https://www.makeshorts.ai/) | Pay-per-minute | Web | Flexible minute-based pricing |
+| [Marly Studio](https://marly.studio/) | Free (1h/week for guests or 3h/week free with Google sign-in); paid removes watermark | Web | Turns Twitch, Kick and TikTok stream VODs into captioned 9:16 Shorts with AI highlight detection |
 | [WayinVideo](https://wayin.ai/) | Free (200 credits); from $4.99/mo | Web | Keyword-search to pinpoint exact moments |
 | [Pictory](https://pictory.ai/) | From $19/mo | Web | Text/blog-to-video with 10M+ stock assets |
 | [Quso.ai](https://quso.ai/) | Free (75 credits/mo) | Web | AI clipping + templates + scheduling + publishing |
