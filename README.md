@@ -174,6 +174,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 | [Later](https://later.com/) | 14-day free trial; from $25/mo | Best visual grid planning for Instagram |
 | [Sprout Social](https://sproutsocial.com/) | From ~$199/seat/mo | Enterprise analytics, social listening, CRM |
 | [Publer](https://publer.com/) | Free; from ~$4/mo | Most affordable paid option |
+| [Sofia](https://www.sofia-post.com/en) | Freemium | Draft captions from photos and schedule social posts in WhatsApp |
 | [SocialBee](https://socialbee.com/) | From $29/mo | Evergreen content recycling |
 | [Metricool](https://metricool.com/) | Free (1 brand); from $20/mo | Scheduling + analytics combined |
 | [Planoly](https://www.planoly.com/) | From $16/mo | Best Instagram visual grid preview |
