@@ -193,6 +193,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 | [HeyGen](https://www.heygen.com/) | Free (3 videos/mo); from $29/mo | AI avatars with 175+ language lip sync |
 | [Synthesia](https://www.synthesia.io/) | Free (10 min/mo); from $18/mo | AI avatars, SCORM compliance on higher tiers |
 | [D-ID](https://www.d-id.com/) | From ~$5.90/mo | Budget-friendly AI avatars |
+| [LobbyClip](https://www.lobbyclip.com/) | $4.99 one-time per 480p video | Turns two photos into Hotel Lobby-style AI duo clips for friends, couples and pets. |
 | [Lumen5](https://lumen5.com/) | Free (5 videos/mo); from $19/mo | Best at blog/URL-to-video conversion |
 | [InVideo AI](https://invideo.io/) | Free; from $25/mo | Prompt-driven with 16M+ stock assets |
 | [Fliki](https://fliki.ai/) | Free (5 min); from $21/mo | 1,300+ AI voices across 80+ languages |
