@@ -87,6 +87,7 @@ Tools that use AI to identify compelling moments in long-form videos and automat
 | [Happy Scribe](https://www.happyscribe.com/) | Free (10 min); from $17/mo | Web | Hybrid human + AI transcription for highest accuracy |
 | [Descript](https://www.descript.com/) | Free; from $16/mo | Web, Desktop | Edit video by editing transcript text |
 | [Rev](https://www.rev.com/) | AI: $0.25/min; Human: $1.99/min | Web, API | Human transcription option for critical accuracy |
+| [TranscriptWorks](https://transcriptworks.com/auto-subtitle-generator) | Free | Web | Automatic subtitles from a video or link, SRT or VTT download |
 
 ### Open-Source Transcription
 
